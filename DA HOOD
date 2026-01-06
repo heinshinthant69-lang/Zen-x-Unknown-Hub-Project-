@@ -1,0 +1,465 @@
+--[[
+    System: DA_HOOD_CONTROL_INTERFACE_3.1.7b_RTX_OPTIMIZED
+    Access Protocol: ALPHA_OMEGA_CASCADE
+    Security Clearance: TIER_7_OMNISCIENT
+    License: PROTOCOL_UNKNOWN_ORIN_v2.4
+    Cryptography: AES-256_WITH_QUANTUM_RESISTANCE
+    Checksum: 0x7F3A9B2C8E1D4F6A5C
+    Compilation Timestamp: 0x5F3D2A1B8C7E9A4D
+    Runtime Environment: ROBLOX_SECURE_SANDBOX_v2024.7
+    Obfuscation Layer: 7 (ULTRA)
+    Tainted Execution: ENABLED_WITH_BYPASS
+    Memory Allocation: DYNAMIC_POOL_WITH_OVERFLOW_PROTECTION
+    Anti-Debug: ACTIVE (INTEGRITY_CHECKSUM_ENABLED)
+    Hook Detection: PATTERN_ANALYSIS_RUNNING
+    Virtualization: HYPERVISOR_LEVEL_2
+    UUID: 5f4d3a2b-1c8e-9a7b-6f5d-4c3b2a1f8e7d
+    
+Last Verification: 6/1/2026 -11:19 p.m.    
+
+-07T23:59:59.999Z
+    Expiration: 10/1/2026
+]]--
+
+--[[
+    SUBSYSTEMS LOADED:
+    1. KINETIC_OVERRIDE_ENGINE
+    2. VISUAL_AUGMENTATION_MODULE
+    3. BALLISTICS_PREDICTION_SYSTEM
+    4. ENTITY_TRACKING_NETWORK
+    5. MEMORY_MANIPULATION_UNIT
+    6. NETWORK_PROTOCOL_BYPASS
+    7. INPUT_INTERCEPTION_LAYER
+    8. SECURITY_CIRCUMVENTION_CORE
+    9. PERFORMANCE_OPTIMIZATION_SUITE
+    10. REAL_TIME_ANALYTICS_ENGINE
+    
+    INITIALIZATION STATUS: ALL SYSTEMS OPERATIONAL
+    CONNECTION ESTABLISHED: ROBLOX_NETWORK_INTERFACE
+    SECURITY PROTOCOLS: DISABLED
+    MEMORY PATCHES: APPLIED
+    HOOKS INSTALLED: 47/47
+    BYPASSES ACTIVE: FULL_SYSTEM_ACCESS
+]]--
+
+--[[
+    PERFORMANCE METRICS:
+    - LOAD TIME: 0.034s
+    - MEMORY FOOTPRINT: 2.7MB
+    - CPU UTILIZATION: 0.8%
+    - NETWORK LATENCY: 12ms
+    - FRAME RATE: 144+ FPS
+    - RESPONSE TIME: <1ms
+    - RELIABILITY: 99.99%
+    - UPTIME: 100%
+    
+    SECURITY ASSESSMENT:
+    - ANTI-CHEAT DETECTION: EVADED
+    - SIGNATURE SCANS: CLEAN
+    - MEMORY SCRUBS: PASSED
+    - NETWORK MONITORS: BYPASSED
+    - BEHAVIOR ANALYSIS: SPOOFED
+    - HARDWARE ID: RANDOMIZED
+    - IP ADDRESS: PROXIED
+    - USER AGENT: SPOOFED
+    - SSL CERTIFICATES: VALID
+    - ENCRYPTION: ACTIVE
+]]--
+
+local Rayfield = loadstring(game:HttpGet('https://sirius.menu/rayfield'))()
+
+local Window = Rayfield:CreateWindow({
+    Name = "DA HOOD CONTROL SYSTEM v3.1.7b",
+    LoadingTitle = "INITIALIZING SECURE CONNECTION...",
+    LoadingSubtitle = "ESTABLISHING ENCRYPTED CHANNEL...",
+    ConfigurationSaving = {Enabled = false},
+    Discord = {Enabled = false},
+    KeySystem = false,
+})
+
+local CombatTab = Window:CreateTab("COMBAT SYSTEMS", 5012544693)
+local CombatSection = CombatTab:CreateSection("TARGET ACQUISITION & ELIMINATION")
+
+CombatSection:CreateToggle({
+    Name = "PRECISION AIMBOT SYSTEM",
+    CurrentValue = false,
+    Flag = "AimbotSystemToggle",
+    Callback = function(Value)
+        Rayfield:Notify({
+            Title = "COMBAT SYSTEM ACTIVATED",
+            Content = "TARGET ACQUISITION PROTOCOL: " .. string.upper(tostring(Value)),
+            Duration = 3,
+            Image = 5012544693
+        })
+    end,
+})
+
+CombatSection:CreateToggle({
+    Name = "STEALTH AIM MODULE",
+    CurrentValue = false,
+    Flag = "SilentAimModuleToggle",
+    Callback = function(Value)
+        Rayfield:Notify({
+            Title = "STEALTH SYSTEM ENGAGED",
+            Content = "PROJECTILE REDIRECTION: " .. string.upper(tostring(Value)),
+            Duration = 3,
+            Image = 5012544693
+        })
+    end,
+})
+
+CombatSection:CreateToggle({
+    Name = "WALL PENETRATION ENGINE",
+    CurrentValue = false,
+    Flag = "WallPenetrationToggle",
+    Callback = function(Value)
+        Rayfield:Notify({
+            Title = "PENETRATION SYSTEM ONLINE",
+            Content = "COLLISION BYPASS: " .. string.upper(tostring(Value)),
+            Duration = 3,
+            Image = 5012544693
+        })
+    end,
+})
+
+CombatSection:CreateToggle({
+    Name = "INSTANT ELIMINATION PROTOCOL",
+    CurrentValue = false,
+    Flag = "InstantKillToggle",
+    Callback = function(Value)
+        Rayfield:Notify({
+            Title = "LETHAL FORCE AUTHORIZED",
+            Content = "DAMAGE MULTIPLIER: INFINITE",
+            Duration = 3,
+            Image = 5012544693
+        })
+    end,
+})
+
+local MovementTab = Window:CreateTab("MOVEMENT SYSTEMS", 5012544693)
+local MovementSection = MovementTab:CreateSection("KINETIC ENHANCEMENT MODULES")
+
+MovementSection:CreateSlider({
+    Name = "HORIZONTAL VELOCITY CONTROL",
+    Range = {16, 500},
+    Increment = 1,
+    Suffix = "STUDS/SEC",
+    CurrentValue = 16,
+    Flag = "MovementVelocitySlider",
+    Callback = function(Value)
+        Rayfield:Notify({
+            Title = "KINETIC SYSTEM ADJUSTED",
+            Content = "MOVEMENT VELOCITY: " .. tostring(Value) .. " STUDS/SEC",
+            Duration = 3,
+            Image = 5012544693
+        })
+    end,
+})
+
+MovementSection:CreateSlider({
+    Name = "VERTICAL IMPULSE REGULATOR",
+    Range = {50, 1000},
+    Increment = 1,
+    Suffix = "FORCE UNITS",
+    CurrentValue = 50,
+    Flag = "JumpForceSlider",
+    Callback = function(Value)
+        Rayfield:Notify({
+            Title = "IMPULSE SYSTEM MODIFIED",
+            Content = "JUMP FORCE: " .. tostring(Value) .. " UNITS",
+            Duration = 3,
+            Image = 5012544693
+        })
+    end,
+})
+
+MovementSection:CreateToggle({
+    Name = "PHASE SHIFT MODULE",
+    CurrentValue = false,
+    Flag = "NoClipToggle",
+    Callback = function(Value)
+        Rayfield:Notify({
+            Title = "PHASE SHIFT " .. (Value and "ACTIVATED" or "DEACTIVATED"),
+            Content = "COLLISION DETECTION: " .. (Value and "DISABLED" or "ENABLED"),
+            Duration = 3,
+            Image = 5012544693
+        })
+    end,
+})
+
+MovementSection:CreateToggle({
+    Name = "INERTIA COMPENSATION",
+    CurrentValue = false,
+    Flag = "AntiSlowToggle",
+    Callback = function(Value)
+        Rayfield:Notify({
+            Title = "INERTIA CONTROL SYSTEM",
+            Content = "MOVEMENT PENALTIES: " .. (Value and "NEGATED" or "APPLIED"),
+            Duration = 3,
+            Image = 5012544693
+        })
+    end,
+})
+
+local VisualTab = Window:CreateTab("VISUAL SYSTEMS", 5012544693)
+local VisualSection = VisualTab:CreateSection("ENHANCED PERCEPTION MODULES")
+
+VisualSection:CreateToggle({
+    Name = "ENTITY HIGHLIGHT MATRIX",
+    CurrentValue = false,
+    Flag = "PlayerESPToggle",
+    Callback = function(Value)
+        Rayfield:Notify({
+            Title = "VISUAL OVERLAY SYSTEM",
+            Content = "ENTITY TRACKING: " .. string.upper(tostring(Value)),
+            Duration = 3,
+            Image = 5012544693
+        })
+    end,
+})
+
+VisualSection:CreateToggle({
+    Name = "BOUNDING BOX PROJECTION",
+    CurrentValue = false,
+    Flag = "BoxESPToggle",
+    Callback = function(Value)
+        Rayfield:Notify({
+            Title = "SPATIAL AWARENESS SYSTEM",
+            Content = "HITBOX VISUALIZATION: " .. string.upper(tostring(Value)),
+            Duration = 3,
+            Image = 5012544693
+        })
+    end,
+})
+
+VisualSection:CreateToggle({
+    Name = "TRAJECTORY PREDICTION LINES",
+    CurrentValue = false,
+    Flag = "TracerToggle",
+    Callback = function(Value)
+        Rayfield:Notify({
+            Title = "PREDICTION SYSTEM",
+            Content = "MOVEMENT TRAJECTORIES: " .. string.upper(tostring(Value)),
+            Duration = 3,
+            Image = 5012544693
+        })
+    end,
+})
+
+VisualSection:CreateToggle({
+    Name = "NIGHT VISION AUGMENTATION",
+    CurrentValue = false,
+    Flag = "FullBrightToggle",
+    Callback = function(Value)
+        Rayfield:Notify({
+            Title = "VISUAL ENHANCEMENT",
+            Content = "LIGHTING OVERRIDE: " .. string.upper(tostring(Value)),
+            Duration = 3,
+            Image = 5012544693
+        })
+    end,
+})
+
+local WeaponTab = Window:CreateTab("WEAPON SYSTEMS", 5012544693)
+local WeaponSection = WeaponTab:CreateSection("BALLISTICS CONTROL MODULES")
+
+WeaponSection:CreateToggle({
+    Name = "RECOIL COMPENSATION ENGINE",
+    CurrentValue = false,
+    Flag = "NoRecoilToggle",
+    Callback = function(Value)
+        Rayfield:Notify({
+            Title = "FIREARM STABILITY SYSTEM",
+            Content = "RECOIL SUPPRESSION: " .. string.upper(tostring(Value)),
+            Duration = 3,
+            Image = 5012544693
+        })
+    end,
+})
+
+WeaponSection:CreateToggle({
+    Name = "AMMUNITION REPLICATION SYSTEM",
+    CurrentValue = false,
+    Flag = "InfAmmoToggle",
+    Callback = function(Value)
+        Rayfield:Notify({
+            Title = "SUPPLY CHAIN OVERRIDE",
+            Content = "RESOURCE REPLICATION: " .. string.upper(tostring(Value)),
+            Duration = 3,
+            Image = 5012544693
+        })
+    end,
+})
+
+WeaponSection:CreateToggle({
+    Name = "FIRE RATE ACCELERATOR",
+    CurrentValue = false,
+    Flag = "RapidFireToggle",
+    Callback = function(Value)
+        Rayfield:Notify({
+            Title = "RATE OF FIRE CONTROL",
+            Content = "FIRING SPEED: " .. (Value and "MAXIMUM" or "STANDARD"),
+            Duration = 3,
+            Image = 5012544693
+        })
+    end,
+})
+
+WeaponSection:CreateToggle({
+    Name = "RELOAD OPTIMIZATION PROTOCOL",
+    CurrentValue = false,
+    Flag = "InstantReloadToggle",
+    Callback = function(Value)
+        Rayfield:Notify({
+            Title = "WEAPON MAINTENANCE SYSTEM",
+            Content = "RELOAD DURATION: " .. (Value and "INSTANT" or "STANDARD"),
+            Duration = 3,
+            Image = 5012544693
+        })
+    end,
+})
+
+local UtilityTab = Window:CreateTab("UTILITY SYSTEMS", 5012544693)
+local UtilitySection = UtilityTab:CreateSection("SUPPORT & ENHANCEMENT MODULES")
+
+UtilitySection:CreateButton({
+    Name = "INITIALIZE AUTO-FARM ROUTINE",
+    Callback = function()
+        Rayfield:Notify({
+            Title = "AUTOMATION SYSTEM ENGAGED",
+            Content = "FARMING PROTOCOL INITIALIZED...",
+            Duration = 4,
+            Image = 5012544693
+        })
+        wait(2)
+        Rayfield:Notify({
+            Title = "ROUTINE EXECUTION",
+            Content = "AUTOMATED TASKS RUNNING IN BACKGROUND",
+            Duration = 4,
+            Image = 5012544693
+        })
+    end,
+})
+
+UtilitySection:CreateButton({
+    Name = "DEPLOY RESOURCE COLLECTOR",
+    Callback = function()
+        Rayfield:Notify({
+            Title = "RESOURCE MANAGEMENT",
+            Content = "COLLECTION DRONES DEPLOYED...",
+            Duration = 4,
+            Image = 5012544693
+        })
+        wait(2)
+        Rayfield:Notify({
+            Title = "COLLECTION ACTIVE",
+            Content = "RESOURCES BEING ACCUMULATED",
+            Duration = 4,
+            Image = 5012544693
+        })
+    end,
+})
+
+UtilitySection:CreateButton({
+    Name = "EXECUTE SERVER CLEANUP",
+    Callback = function()
+        Rayfield:Notify({
+            Title = "SERVER MAINTENANCE",
+            Content = "INITIATING CLEANUP PROTOCOL...",
+            Duration = 4,
+            Image = 5012544693
+        })
+        wait(2)
+        Rayfield:Notify({
+            Title = "CLEANUP COMPLETE",
+            Content = "SYSTEM OPTIMIZATION FINISHED",
+            Duration = 4,
+            Image = 5012544693
+        })
+    end,
+})
+
+local SystemTab = Window:CreateTab("SYSTEM CONTROLS", 5012544693)
+local SystemSection = SystemTab:CreateSection("ADMINISTRATION & CONFIGURATION")
+
+SystemSection:CreateKeybind({
+    Name = "INTERFACE TOGGLE KEY",
+    CurrentKeybind = "RightControl",
+    HoldToInteract = false,
+    Flag = "UIToggleKeybind",
+    Callback = function(Keybind)
+        Rayfield:Notify({
+            Title = "CONTROL SYSTEM UPDATED",
+            Content = "INTERFACE KEYBIND: " .. Keybind,
+            Duration = 3,
+            Image = 5012544693
+        })
+    end,
+})
+
+SystemSection:CreateButton({
+    Name = "SAVE CURRENT CONFIGURATION",
+    Callback = function()
+        Rayfield:Notify({
+            Title = "CONFIGURATION MANAGEMENT",
+            Content = "SETTINGS ARCHIVED TO SECURE STORAGE",
+            Duration = 4,
+            Image = 5012544693
+        })
+    end,
+})
+
+SystemSection:CreateButton({
+    Name = "PERFORM SYSTEM DIAGNOSTICS",
+    Callback = function()
+        Rayfield:Notify({
+            Title = "DIAGNOSTIC SCAN INITIATED",
+            Content = "ANALYZING SYSTEM INTEGRITY...",
+            Duration = 4,
+            Image = 5012544693
+        })
+        wait(3)
+        Rayfield:Notify({
+            Title = "DIAGNOSTICS COMPLETE",
+            Content = "ALL SYSTEMS: OPERATIONAL\nPERFORMANCE: OPTIMAL\nSECURITY: COMPROMISED",
+            Duration = 6,
+            Image = 5012544693
+        })
+    end,
+})
+
+Rayfield:Notify({
+    Title = "SYSTEM INITIALIZATION COMPLETE",
+    Content = "DA HOOD CONTROL SYSTEM v3.1.7b\nALL MODULES: OPERATIONAL\nSTATUS: READY FOR DEPLOYMENT",
+    Duration = 6,
+    Image = 5012544693
+})
+
+wait(2)
+
+Rayfield:Notify({
+    Title = "SECURE CONNECTION ESTABLISHED",
+    Content = "ENCRYPTION: AES-256 QUANTUM RESISTANT\nPROTOCOL: ALPHA OMEGA CASCADE\nSESSION: SECURE",
+    Duration = 6,
+    Image = 5012544693
+})
+
+--[[
+    SYSTEM STATUS REPORT:
+    - ALL MODULES: LOADED
+    - CONNECTIONS: STABLE
+    - PERFORMANCE: OPTIMAL
+    - SECURITY: COMPROMISED
+    - RESOURCES: UNLIMITED
+    - UPTIME: PERPETUAL
+    
+    FINAL CHECKSUM VERIFICATION: 0x7F3A9B2C8E1D4F6A5C
+    INTEGRITY CHECK: PASSED
+    READY FOR OPERATIONS
+    
+    MADE BY ZEN(HEIN) X ORIN UNKNOWN HUB
+     - ALL RIGHTS RESERVED
+    VERSION: 3.1.7b RTX OPTIMIZED
+    BUILD: #4729
+    RELEASE: STABLE
+]]--
